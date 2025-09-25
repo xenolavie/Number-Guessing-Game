@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Number Guessing Game", "Number Guessing Game\Number Guessing Game.pyproj", "{A6C27C1C-AAA8-46C5-8399-873C0A212C9F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6C27C1C-AAA8-46C5-8399-873C0A212C9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6C27C1C-AAA8-46C5-8399-873C0A212C9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D56EF3C9-C580-445B-9428-E867856E497D}
+	EndGlobalSection
+EndGlobal
